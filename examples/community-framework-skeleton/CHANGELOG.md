@@ -1,5 +1,12 @@
 # evlog-community-framework-skeleton
 
+## 5.0.0
+
+### Patch Changes
+
+- Updated dependencies [[`bb3ec19`](https://github.com/HugoRCD/evlog/commit/bb3ec1932402861fd12bb47633c191cf3c993941), [`bb3ec19`](https://github.com/HugoRCD/evlog/commit/bb3ec1932402861fd12bb47633c191cf3c993941)]:
+  - evlog@2.19.0
+
 ## 4.0.1
 
 ### Patch Changes
